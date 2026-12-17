@@ -1,0 +1,22 @@
+{
+  "name": "@app/auth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OIDC sign-in: role mapping (shared), token verification (server, jose) and the browser sign-in flow (oidc-client-ts, Authorization Code + PKCE).",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server.ts",
+    "./browser": "./src/browser.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "jose": "^6.3.1",
+    "oidc-client-ts": "^3.5.0"
+  }
+}

@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Test output
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Projects generated during local runs / e2e
+.generated/
+.e2e-output/
+.e2e-data/
+
+# Local data written by generated apps or tools (Meshy task state, server data folders)
+.meshy-state.json
+data/
+!apps/generator-service/templates/**/data/
+
+# Environment & secrets (never commit API keys such as MESHY_API_KEY)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Transfer staging used when delivering builds, and local helper scripts
+.transfer/
+.sync-templates.sh

@@ -1,0 +1,27 @@
+/* RTS-SILICON panel styles (scoped by the rts- prefix). */
+.rts { display: grid; gap: 0.55rem; font-size: 0.8125rem; }
+.rts-h { margin: 0.4rem 0 0; font-size: 0.75rem; color: var(--muted, #5a6672); font-weight: 650; }
+.rts-row { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.rts-wide { width: 100%; display: flex; align-items: center; gap: 0.5rem; justify-content: flex-start; }
+.rts-lead { margin: 0; font-weight: 600; }
+.rts-hint { margin: 0; color: var(--muted, #5a6672); font-size: 0.75rem; }
+.rts-sel { margin: 0; font-weight: 600; }
+.rts-alert { margin: 0; padding: 0.3rem 0.5rem; border-radius: 4px; background: #3a1210; color: #ffb4a8; font-weight: 600; }
+.rts-faction { display: flex; gap: 0.6rem; align-items: center; }
+.rts-credits { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.rts-swatch { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; box-shadow: 0 0 6px currentColor; flex: none; }
+.rts-swatch-lg { width: 1.4rem; height: 2.4rem; border-radius: 3px; }
+.rts-seg { display: flex; gap: 2px; }
+.rts-seg .tool { flex: 1; }
+.rts-progress { position: relative; height: 1.3rem; border-radius: 3px; background: rgba(127, 127, 127, 0.18); overflow: hidden; }
+.rts-progress > div { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, #1f8fa8, #5fe3ff); }
+.rts-progress > span { position: relative; padding-left: 0.4rem; font-size: 0.72rem; line-height: 1.3rem; text-transform: capitalize; color: #fff; text-shadow: 0 1px 2px #000; }
+.rts-score { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+.rts-score li { display: grid; grid-template-columns: auto 1fr auto; gap: 0.45rem; align-items: center; }
+.rts-score small { display: block; color: var(--muted, #5a6672); font-size: 0.68rem; }
+.rts-score-num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.rts-status { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.rts-chip { border-radius: 999px; padding: 0.05rem 0.5rem; font-size: 0.7rem; font-weight: 700; }
+.rts-chip-shark { background: #ffb020; color: #1a1205; }
+.rts-box { position: absolute; display: none; border: 1px solid #7cf3ff; background: rgba(124, 243, 255, 0.12); pointer-events: none; z-index: 3; }
+.rts-status, .rts-status > span { white-space: nowrap; }

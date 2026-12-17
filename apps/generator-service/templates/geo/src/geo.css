@@ -1,0 +1,22 @@
+/* Overlay roots placed over the canvas by <Overlay> and <Label>. */
+.geo-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.geo-label { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 4; will-change: transform; }
+/* Map HUD (inside the viewport). Scoped with the geo- prefix. */
+.geo-hud { position: absolute; inset: 0; pointer-events: none; font: 12px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; color: #e8eef2; }
+.geo-hud-controls { position: absolute; top: 10px; left: 10px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; pointer-events: auto; }
+.geo-seg { display: inline-flex; background: rgba(10, 18, 24, 0.82); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 6px; overflow: hidden; }
+.geo-seg button { all: unset; cursor: pointer; padding: 5px 10px; color: #c9d6de; }
+.geo-seg button:hover { background: rgba(255, 255, 255, 0.08); }
+.geo-seg button.is-on { background: #2f80ed; color: #fff; }
+.geo-seg button:focus-visible { outline: 2px solid #8ec5ff; outline-offset: -2px; }
+.geo-check { display: inline-flex; gap: 5px; align-items: center; background: rgba(10, 18, 24, 0.82); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 6px; padding: 4px 8px; }
+.geo-scale { position: absolute; left: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 2px; text-shadow: 0 1px 2px #000; }
+.geo-scale-bar { display: block; height: 5px; border: 2px solid #e8eef2; border-top: 0; min-width: 10px; }
+.geo-credits { position: absolute; right: 0; bottom: 0; max-width: 70%; padding: 2px 6px; background: rgba(255, 255, 255, 0.78); color: #333; font-size: 10.5px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 0 8px; justify-content: flex-end; border-top-left-radius: 4px; }
+.geo-credits a { color: #1a4f8a; text-decoration: none; }
+.geo-credits a:hover { text-decoration: underline; }
+.geo-hud-light .geo-scale { color: #15212d; text-shadow: 0 1px 2px #fff; }
+.geo-hud-light .geo-scale-bar { border-color: #15212d; }
+.geo-markers { position: absolute; inset: 0; pointer-events: none; z-index: 4; overflow: hidden; }
+.geo-marker { position: absolute; left: 0; top: 0; will-change: transform; }
+.geo-marker.is-interactive { pointer-events: auto; cursor: pointer; }

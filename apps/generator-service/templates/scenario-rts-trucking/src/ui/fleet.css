@@ -1,0 +1,103 @@
+/* RTS-TRUCKING panels. Uses the shell's colour variables; everything is scoped with the fleet- prefix. */
+.fleet { display: grid; gap: 0.6rem; font-size: 0.8125rem; }
+.fleet-muted { color: var(--muted); font-weight: 400; }
+.fleet-bad { color: var(--danger); }
+.fleet-error { margin: 0; padding: 0.4rem 0.55rem; border-radius: var(--radius); background: #fde8e7; color: var(--danger); }
+.fleet-empty { color: var(--muted); padding: 0.5rem 0; list-style: none; }
+
+.fleet-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.35rem; }
+.fleet-kpi { display: grid; gap: 0.1rem; padding: 0.45rem 0.4rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; text-align: center; }
+.fleet-kpi strong { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.fleet-kpi span { font-size: 0.68rem; color: var(--muted); line-height: 1.15; }
+.fleet-kpi-warn strong { color: var(--warn); }
+.fleet-kpi-bad strong { color: var(--danger); }
+
+.fleet-search { font: inherit; padding: 0.4rem 0.55rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: inherit; }
+.fleet-filters { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.fleet-filter { font: inherit; font-size: 0.75rem; padding: 0.2rem 0.55rem; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; }
+.fleet-filter.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.fleet-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 52vh; overflow: auto; }
+.fleet-row { all: unset; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: auto 1fr; gap: 0.5rem; align-items: start; padding: 0.4rem 0.45rem; border-radius: var(--radius); cursor: pointer; }
+.fleet-row:hover { background: var(--accent-wash); }
+.fleet-row.is-selected { background: var(--accent-wash); box-shadow: inset 3px 0 0 var(--accent); }
+.fleet-row:focus-visible { outline: 2px solid var(--accent); }
+.fleet-row-main { display: grid; gap: 0.1rem; min-width: 0; }
+.fleet-row-top { display: flex; gap: 0.4rem; align-items: baseline; }
+.fleet-row-driver { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fleet-row-sub { color: var(--muted); font-size: 0.75rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fleet-dot { width: 0.65rem; height: 0.65rem; border-radius: 50%; margin-top: 0.25rem; box-shadow: 0 0 0 2px #fff, 0 0 0 3px rgba(0, 0, 0, 0.12); }
+.fleet-dot-lg { width: 0.9rem; height: 0.9rem; margin-top: 0.35rem; }
+.fleet-flag { font-size: 0.65rem; font-weight: 700; color: #fff; background: #e5383b; border-radius: 3px; padding: 0 0.3rem; }
+.fleet-tags { display: flex; flex-wrap: wrap; gap: 0.2rem; margin-top: 0.1rem; }
+.fleet-tag { font-size: 0.65rem; padding: 0 0.35rem; border-radius: 3px; background: #eef1f4; color: #3c4a56; }
+.fleet-tag-late, .fleet-tag-fault, .fleet-tag-temp { background: #fde8e7; color: var(--danger); }
+.fleet-tag-late-risk, .fleet-tag-hos-low, .fleet-tag-speeding, .fleet-tag-fuel { background: #fdf1dc; color: var(--warn); }
+.fleet-tag-weather { background: #ece8ff; color: #5a43c9; }
+.fleet-tag-traffic { background: #fff0e0; color: #b35c00; }
+.fleet-home { justify-self: start; }
+
+.fleet-detail-head { display: grid; grid-template-columns: auto 1fr auto; gap: 0.55rem; align-items: start; }
+.fleet-detail-head h3 { margin: 0; font-size: 1rem; }
+.fleet-close { all: unset; cursor: pointer; font-size: 1.3rem; line-height: 1; padding: 0 0.3rem; color: var(--muted); }
+.fleet-close:hover { color: var(--ink); }
+.fleet-banner { padding: 0.45rem 0.55rem; border-radius: var(--radius); }
+.fleet-banner-bad { background: #fde8e7; color: #7a1b14; }
+.fleet-card { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 0.55rem 0.6rem; display: grid; gap: 0.35rem; }
+.fleet-card h4 { margin: 0; font-size: 0.75rem; color: var(--muted); font-weight: 650; }
+.fleet-card dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.7rem; }
+.fleet-card dt { color: var(--muted); }
+.fleet-card dd { margin: 0; }
+.fleet-eta-at-risk { color: var(--warn); font-weight: 600; }
+.fleet-eta-late { color: var(--danger); font-weight: 600; }
+.fleet-meter { display: grid; grid-template-columns: 6.5rem 1fr 3rem; gap: 0.5rem; align-items: center; font-variant-numeric: tabular-nums; }
+.fleet-meter-bar { height: 0.45rem; border-radius: 999px; background: #e6ebef; overflow: hidden; }
+.fleet-meter-bar > span { display: block; height: 100%; background: #1fbf75; }
+.fleet-meter.is-low .fleet-meter-bar > span { background: #e5383b; }
+.fleet-meter.is-low { color: var(--danger); }
+.fleet-mini { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.2rem; }
+.fleet-sev { display: inline-block; width: 0.55rem; height: 0.55rem; transform: rotate(45deg); margin-right: 0.4rem; background: #9aa7b1; }
+.fleet-sev-medium { background: #f4b400; }
+.fleet-sev-high { background: #e5383b; }
+.fleet-actions { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.fleet-flag-form { display: flex; gap: 0.3rem; width: 100%; }
+.fleet-flag-form input { flex: 1; font: inherit; padding: 0.3rem 0.45rem; border: 1px solid var(--line); border-radius: var(--radius); }
+
+.fleet-tabs { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--line); }
+.fleet-tab { all: unset; cursor: pointer; padding: 0.3rem 0.6rem; border-bottom: 2px solid transparent; color: var(--muted); }
+.fleet-tab.is-on { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+.fleet-feed-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; max-height: 26vh; overflow: auto; }
+.fleet-feed-list button { all: unset; box-sizing: border-box; display: block; width: 100%; padding: 0.25rem 0.35rem; border-radius: 4px; cursor: pointer; }
+.fleet-feed-list button:hover { background: var(--accent-wash); }
+.fleet-feed-time { display: inline-block; min-width: 4.6rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.fleet-alert-kind { display: inline-block; font-size: 0.65rem; font-weight: 700; padding: 0 0.35rem; margin-right: 0.4rem; border-radius: 3px; color: #fff; }
+.fleet-alert-weather { background: #7b61ff; }
+.fleet-alert-traffic { background: #ff8c1a; }
+.fleet-incident { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; padding: 0.25rem 0.35rem; }
+.fleet-incident select { margin-left: auto; font: inherit; }
+
+.fleet-status { display: inline-flex; gap: 0.45rem; align-items: center; font-size: 0.8125rem; white-space: nowrap; }
+.fleet-chip { border-radius: 999px; padding: 0.05rem 0.5rem; font-size: 0.72rem; font-weight: 650; }
+.fleet-chip-warn { background: #f4b400; color: #2a1d00; }
+.fleet-chip-bad { background: #e5383b; color: #fff; }
+
+/* Map labels (inside the viewport) */
+.fleet-label { background: rgba(12, 20, 26, 0.88); color: #fff; padding: 2px 7px; border-radius: 4px; font: 12px/1.4 system-ui, sans-serif; white-space: nowrap; }
+.fleet-pin { display: flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.92); color: #15212d; padding: 2px 7px 2px 4px; border-radius: 999px; font: 11px/1.4 system-ui, sans-serif; white-space: nowrap; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3); }
+.fleet-pin-dot { width: 9px; height: 9px; border-radius: 50%; background: #4aa3ff; border: 2px solid #0b5cff; }
+
+/* Incident dialog */
+.fleet-modal { position: fixed; inset: 0; background: rgba(10, 16, 22, 0.55); display: grid; place-items: center; z-index: 1000; padding: 1rem; }
+.fleet-dialog { background: var(--panel); color: var(--ink); border-radius: 10px; width: min(640px, 100%); max-height: calc(100vh - 2rem); overflow: auto; padding: 1.1rem 1.2rem; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35); display: grid; gap: 0.7rem; font-size: 0.875rem; }
+.fleet-dialog h2 { margin: 0; font-size: 1.1rem; }
+.fleet-dialog p { margin: 0; }
+.fleet-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 0.8rem; }
+.fleet-grid label, .fleet-grid fieldset { display: grid; gap: 0.25rem; font-weight: 600; font-size: 0.8125rem; }
+.fleet-grid fieldset { border: 0; padding: 0; margin: 0; }
+.fleet-grid legend { padding: 0; margin-bottom: 0.25rem; }
+.fleet-grid input, .fleet-grid select, .fleet-grid textarea { font: inherit; font-weight: 400; padding: 0.4rem 0.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: inherit; }
+.fleet-grid .fleet-inline { display: inline-flex; gap: 0.3rem; align-items: center; font-weight: 400; margin-right: 0.8rem; }
+.fleet-span2 { grid-column: span 2; }
+.fleet-field-error { color: var(--danger); font-weight: 400; font-size: 0.75rem; }
+.fleet-dialog-actions { display: flex; justify-content: flex-end; gap: 0.4rem; }
+@media (max-width: 560px) { .fleet-grid { grid-template-columns: 1fr; } .fleet-span2 { grid-column: auto; } }

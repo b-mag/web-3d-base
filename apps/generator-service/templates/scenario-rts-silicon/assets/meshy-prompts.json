@@ -1,0 +1,42 @@
+{
+  "$comment": "Prompts used by `npm run models` (tools/meshy). Edit freely and re-run with --force=<name> to regenerate one model. Each model costs about 30 Meshy credits (mesh + 2K PBR textures).",
+  "style": "grimy industrial dark fantasy, rain-slick weathered metal, oil stains, rust streaks, soot, scratched paint, small sodium-orange and cyan neon accents, retro-futurist 1980s neo-noir, gritty, highly detailed, real-time ready, clean topology",
+  "models": [
+    {
+      "name": "harvester",
+      "polycount": 8000,
+      "prompt": "Heavy six-wheeled industrial silicon harvester vehicle, armored boxy cab with tinted windows at the front, large rotating crusher drum and intake scoop under the front, open cargo hopper filled with glowing pale-blue crystals on the back, exhaust stacks, hydraulic pistons, warning stripes, compact proportions, no characters",
+      "texture": "dark gunmetal and dirty off-white paint panels, heavy grime and rust, worn hazard stripes, faint cyan glow from the crystal hopper, sodium-orange cab lights"
+    },
+    {
+      "name": "refinery",
+      "polycount": 15000,
+      "prompt": "Brutalist silicon refinery building on a concrete pad, tall smokestacks, cylindrical storage tanks, a ramp and docking bay on one side for harvester vehicles, pipes, gantries, vents, antenna mast, industrial megastructure, no characters",
+      "texture": "stained concrete and blackened steel, rust streaks and soot, rain-wet surfaces, rows of small amber windows, cyan neon strip lights along the docking bay, faded painted warning markings"
+    },
+    {
+      "name": "saboteur",
+      "polycount": 4000,
+      "prompt": "Small hovering sabotage drone, spherical armored body with a single red sensor eye, four thin folding arms with clamps, underslung explosive charge, compact, sinister, no characters",
+      "texture": "matte black battered metal, chipped paint, scratches, glowing red eye, faint red indicator lights, oily grime"
+    },
+    {
+      "name": "crystal",
+      "polycount": 1500,
+      "prompt": "Cluster of three sharp raw silicon crystal shards growing from a small rock base, tall central shard with two smaller ones, alien mineral",
+      "texture": "translucent pale cyan and violet crystal with inner glow, frosted edges, dark rocky base"
+    },
+    {
+      "name": "rock",
+      "polycount": 3000,
+      "prompt": "Tall weathered alien rock spire, eroded layered sandstone with sharp ridges, slightly leaning, desert planet",
+      "texture": "rust-red and dark basalt layered stone, dusty, wind-worn, subtle violet mineral veins"
+    },
+    {
+      "name": "wreck",
+      "polycount": 6000,
+      "prompt": "Wrecked crashed industrial hauler vehicle half buried in sand, broken chassis, torn armor plates, exposed engine, scattered debris, abandoned for years",
+      "texture": "burnt and rusted metal, sand-blasted paint, soot, broken glass, dull and dusty"
+    }
+  ]
+}

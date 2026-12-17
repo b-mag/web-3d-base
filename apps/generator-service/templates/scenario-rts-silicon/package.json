@@ -1,0 +1,27 @@
+{
+  "name": "@app/scenario-rts-silicon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RTS-SILICON sanity-check scenario: harvest pure silicon on a curved alien planet. Exercises every part of the stack. Delete this folder (and tools/meshy) when you start your own application.",
+  "type": "module",
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@app/core": "*",
+    "@app/engine-r3f": "*",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "postprocessing": "^6.39.6",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

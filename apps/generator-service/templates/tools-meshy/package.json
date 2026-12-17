@@ -1,0 +1,14 @@
+{
+  "name": "@app/meshy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generates the RTS-SILICON models with Meshy (text to 3D). Reads MESHY_API_KEY from your environment. Delete this folder together with scenarios/rts-silicon.",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/generate.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "tsx": "^4.20.0"
+  }
+}

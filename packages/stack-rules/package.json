@@ -1,0 +1,16 @@
+{
+  "name": "@web3d/stack-rules",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Question tree, component catalog and recommendation rules for the generator.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}

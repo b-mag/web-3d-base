@@ -1,0 +1,19 @@
+{
+  "name": "@app/storage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scene storage adapters behind one interface (memory, browser localStorage; server adapters added by the generator when a backend is selected).",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@app/core": "*"
+  }
+}

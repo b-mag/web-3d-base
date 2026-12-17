@@ -1,0 +1,14 @@
+{
+  "name": "@app/scenario-rts-emergency",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RTS-EMERGENCY: hurricane-aftermath mission planning and airspace deconfliction with practice situation feeds. Delete this folder when you no longer need it.",
+  "type": "module",
+  "dependencies": {
+    "@app/core": "*",
+    "@app/geo": "*",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "three": "^0.187.0"
+  }
+}
