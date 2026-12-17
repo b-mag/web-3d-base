@@ -4,6 +4,23 @@ A local wizard that generates modular TypeScript starter projects for 3D (and 2D
 applications. It asks a fixed set of questions, recommends a stack, lets you override any component,
 and writes the project to a folder you choose.
 
+Template allows user to select from 3 scenarios ( simple vertical slice) to help the end to end test of the tech stack:  Scenario 1: Think the Dune RTS from 90s, Scenario 2: untested-trucking management tool, Scenario 3: Emergency Management tool.  The following are some screenshots:
+
+Scenario 3: Emergency Management Tool Vertical Slice Template project:
+<img width="1892" height="972" alt="Screenshot 2026-12-16 210847" src="https://github.com/user-attachments/assets/148c5100-0ddd-4d0b-9c34-cc86c63dd23b" />
+
+<img width="1901" height="951" alt="Screenshot 2026-12-16 210810" src="https://github.com/user-attachments/assets/47e7d894-9cfb-425a-a0b9-bd75a34e0d13" />
+
+<img width="1907" height="981" alt="Screenshot 2026-12-16 211007" src="https://github.com/user-attachments/assets/99af01ff-8f05-4537-a332-1d91122a6f1a" />
+
+Scenario 1: 90s style RTS
+<img width="1400" height="820" alt="dev_screenshots_03" src="https://github.com/user-attachments/assets/5ca587d1-7421-42e1-8737-f0a294cf8e41" />
+
+
+
+
+
+
 > **Status: phase 8 complete — all planned phases are done.** The wizard, rules engine and generator are complete and tested. Generated projects
 > contain a working, tested frontend (web shell in the chosen layout, React Three Fiber viewport with a sample .glb,
 > lighting, shadows, FPS overlay, selection, gizmo, inspector, undo/redo, scenario plug-ins) and, when the answers
